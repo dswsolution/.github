@@ -9,7 +9,7 @@
 
   [![Website](https://img.shields.io/badge/🌐_Website-dswsolution.com-0066ff?style=for-the-badge&logoColor=white)](https://dswsolution.com.br)
   [![Email](https://img.shields.io/badge/📧_Email-contato@dswsolution.com-00d4ff?style=for-the-badge)](mailto:contato@dswsolution.com.br)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-DSW_Solution-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/company/dswsolutionltda)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-DSW_Solution-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/dsw-solution-ltda)
   [![Location](https://img.shields.io/badge/📍_Brasil-São_Paulo-34a853?style=for-the-badge)](https://goo.gl/maps/brasil)
 
   <br/>
@@ -189,12 +189,12 @@ Estamos sempre em busca de talentos apaixonados por tecnologia!
 
 | 📧 Email | 🌐 Website | 📞 WhatsApp |
 |:---:|:---:|:---:|
-| [contato@dswsolution.com.br](mailto:contato@dswsolution.com.br) | [dswsolution.com.br](https://dswsolution.com.br) | [+55 (11) 99999-9999](https://wa.me/5511999999999) |
+| [contato@dswsolution.com.br](mailto:contato@dswsolution.com.br) | [dswsolution.com.br](https://dswsolution.com.br) | [+55 (11) 97462-0380](https://wa.me/5511974620380) |
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/company/dswsolutionltda)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/dswsolution)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/dsw-solution-ltda)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/dswsolution)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dswsolution)
 
 </div>
