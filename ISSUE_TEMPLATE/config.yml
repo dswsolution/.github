@@ -1,0 +1,13 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📧 Suporte Comercial
+    url: mailto:contato@dswsolution.com.br
+    about: Entre em contato para questões comerciais ou parcerias
+    
+  - name: 💬 Comunidade
+    url: https://linkedin.com/company/dswsolutionltda
+    about: Conecte-se conosco no LinkedIn
+    
+  - name: 🌐 Website
+    url: https://dswsolution.com.br
+    about: Visite nosso site para mais informações

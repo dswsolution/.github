@@ -1,0 +1,83 @@
+name: ✨ Feature Request
+description: Sugerir uma nova funcionalidade ou melhoria
+title: "[FEATURE] "
+labels: ["enhancement", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Adoramos receber novas ideias! Por favor, descreva sua sugestão em detalhes.
+        
+  - type: input
+    id: project
+    attributes:
+      label: Projeto
+      description: Para qual projeto/repositório é esta sugestão?
+      placeholder: ex. dswsolution/crm-medical
+    validations:
+      required: true
+      
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema ou Necessidade
+      description: Descreva o problema que esta feature resolveria
+      placeholder: Estou sempre frustrado quando...
+    validations:
+      required: true
+      
+  - type: textarea
+    id: solution
+    attributes:
+      label: Solução Proposta
+      description: Descreva como você imagina que a feature deveria funcionar
+      placeholder: Gostaria que...
+    validations:
+      required: true
+      
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativas Consideradas
+      description: Você considerou alguma alternativa?
+      placeholder: Outras opções que pensei foram...
+      
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Impacto/Prioridade
+      options:
+        - 🎯 Crítico - Bloqueador de fluxo principal
+        - 📈 Alto - Melhoria significativa de produtividade
+        - 👍 Médio - Boa melhoria de UX/DX
+        - 💡 Baixo - Nice to have
+    validations:
+      required: true
+      
+  - type: dropdown
+    id: contribution
+    attributes:
+      label: Disposição para Contribuir
+      description: Você gostaria de ajudar a implementar esta feature?
+      options:
+        - Sim, posso implementar e abrir um PR
+        - Sim, posso ajudar com testes/documentação
+        - Não tenho disponibilidade no momento
+    validations:
+      required: true
+      
+  - type: textarea
+    id: context
+    attributes:
+      label: Contexto Adicional
+      description: Adicione qualquer outro contexto, mockups ou referências
+      
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: Verifiquei se esta feature já não foi solicitada
+          required: true
+        - label: Li a documentação existente
+          required: false

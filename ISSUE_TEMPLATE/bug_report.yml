@@ -1,0 +1,86 @@
+name: 🐛 Bug Report
+description: Reportar um problema ou erro em nossos projetos
+title: "[BUG] "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por reportar este bug! Por favor, preencha as informações abaixo para nos ajudar a resolver o problema.
+        
+  - type: input
+    id: project
+    attributes:
+      label: Projeto
+      description: Em qual projeto/repositório você encontrou este bug?
+      placeholder: ex. dswsolution/crm-medical
+    validations:
+      required: true
+      
+  - type: textarea
+    id: description
+    attributes:
+      label: Descrição do Bug
+      description: Descreva claramente o problema encontrado
+      placeholder: O que aconteceu?
+    validations:
+      required: true
+      
+  - type: textarea
+    id: expected
+    attributes:
+      label: Comportamento Esperado
+      description: O que você esperava que acontecesse?
+    validations:
+      required: true
+      
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Passos para Reproduzir
+      description: Como podemos reproduzir este bug?
+      placeholder: |
+        1. Vá para '...'
+        2. Clique em '...'
+        3. Veja o erro
+    validations:
+      required: true
+      
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severidade
+      options:
+        - 🔴 Crítico - Sistema inoperante
+        - 🟠 Alto - Funcionalidade principal afetada
+        - 🟡 Médio - Funcionalidade secundária afetada
+        - 🟢 Baixo - Problema cosmético/menor
+    validations:
+      required: true
+      
+  - type: textarea
+    id: environment
+    attributes:
+      label: Ambiente
+      description: Informações sobre seu ambiente
+      render: shell
+      placeholder: |
+        OS: Windows 11
+        Browser: Chrome 120
+        Version: 1.2.3
+        
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots/Logs
+      description: Adicione screenshots ou logs relevantes
+      
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: Verifiquei se este bug já não foi reportado
+          required: true
+        - label: Estou usando a versão mais recente do projeto
+          required: false
