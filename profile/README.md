@@ -1,7 +1,7 @@
 <!-- Header Banner -->
 <div align="center">
   
-  ![DSW Solution Banner](https://raw.githubusercontent.com/dswsolution/dswsolution/main/assets/images/logo/dsw_logo.png)
+  ![DSW Solution Banner](https://raw.githubusercontent.com/dswsolution/.github/main/assets/images/logo/dsw_logo.png)
 
   # 🚀 DSW Solution Ltda
   
